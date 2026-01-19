@@ -22,9 +22,9 @@ Route::get('/about', function () {
 
 Route::get('/projects', function () {
     $projects = [
-        [ 'title' => 'Project 1', 'description' => 'My first web project'],
-        [ 'title' => 'Project 2', 'description' => 'E-commerce website'],
-        [ 'title' => 'Project 3', 'description' => 'Mobile app design'],
+        [ 'title' => 'Aura Track', 'description' => 'My biggest flutter project, an android app that tracks habits interactively.'],
+        [ 'title' => 'CISC V-Hub', 'description' => 'I handle Module 5 [Frontend]. Desktop application for CISC students to access their grades and other information.'],
+        [ 'title' => 'Thrifty', 'description' => 'An android app made using Android Studio that helps users track their expenses and manage their budget effectively.'],
     ]; 
 
     return view('projects', ['projects' => $projects]);
@@ -33,7 +33,7 @@ Route::get('/projects', function () {
 
 Route::get('/contact', function () {
     $email = 's.salise.yuri@cmu.edu.ph';
-    $phone = '+63 9127341648';
+    $phone = '+63912 734 1648';
 
     return view('contact',
         [
